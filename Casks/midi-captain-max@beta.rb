@@ -1,6 +1,6 @@
 cask "midi-captain-max@beta" do
-  version "1.17.0"
-  sha256 "5821949ad583dd0652c16e8b3aa6b43732361c6d79f5a8c4de510762fcb8caaa"
+  version "1.17.1-beta.1"
+  sha256 "2bb8b67a227c0dfd69e5007ff815a02d6fae0c42034a1306d99637eb9864c3ed"
 
   url "https://github.com/MC-Music-Workshop/midi-captain-max/releases/download/v#{version}/MIDI-Captain-MAX-Config-Editor-v#{version}.app.tar.gz"
   name "MIDI Captain MAX Config Editor Beta"
