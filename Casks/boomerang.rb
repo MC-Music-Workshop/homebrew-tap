@@ -1,6 +1,6 @@
 cask "boomerang" do
-  version "2.6.0"
-  sha256 "08d61437210f08f9543ea9370ce7be7e09d917d2e3e2ea9fc174c7e119109e63"
+  version "3.0.0"
+  sha256 "1f60b2d37ce8e53f5d3aeddda6f3573deebd1ad9ee5005324686faa54a784741"
 
   url "https://github.com/MC-Music-Workshop/boomerang-plugin/releases/download/v#{version}/Boomerang-#{version}.pkg"
   name "Boomerang+"
